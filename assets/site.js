@@ -10,6 +10,10 @@ menu.addEventListener('click', () => toggleMenu(!nav.classList.contains('open'))
 document.addEventListener('click', event => {
   if (!menu.contains(event.target)) toggleMenu(false);
 });
+document.addEventListener('focusin', event => {
+  if (event.target !== menu && !nav.contains(event.target)) toggleMenu(false);
+});
+window.matchMedia('(max-width: 740px)').addEventListener('change', () => toggleMenu(false));
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && nav.classList.contains('open')) {
     toggleMenu(false);
