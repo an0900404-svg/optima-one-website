@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+<linearGradient id="a" x2="1" y2="1"><stop stop-color="#87ccff"/><stop offset=".55" stop-color="#2273ff"/><stop offset="1" stop-color="#1432cc"/></linearGradient>
+<ellipse cx="20" cy="20" rx="18" ry="11" transform="rotate(-45 20 20)" fill="none" stroke="url(#a)" stroke-width="7"/>
+</svg>
